@@ -1,0 +1,80 @@
+[
+{
+  "directory": "C:/Users/Guhan Era/MPLABXProjects/Assignments/Projects/CAR_BLACK_BOX/_build/CAR_BLACK_BOX/default",
+  "command": "c:\\PROGRA~1\\MICROC~1\\xc8\\v3.10\\bin\\xc8-cc.exe -DXPRJ_default=default -D__18F4580__ -D__DEBUG=1 -I\"C:\\Users\\Guhan Era\\MPLABXProjects\\Assignments\\Projects\\CAR_BLACK_BOX\" -c -mcpu=18F4580 \"-mdfp=C:/Users/Guhan Era/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.7.171/xc8\" -fno-short-double -fno-short-float -memi=wordwrite -O0 -maddrqual=ignore -mwarn=-3 -msummary=-psect,-class,+mem,-hex,-file -ginhx32 -Wl,--data-init -mno-keep-startup -mno-download -mno-default-config-bits -std=c99 -gdwarf-3 -mstack=compiled:auto:auto:auto -o CMakeFiles\\CAR_BLACK_BOX_default_default_XC8_assemble.dir\\C_\\Users\\Guhan_Era\\MPLABXProjects\\Assignments\\Projects\\CAR_BLACK_BOX\\main.s.o -c \"C:\\Users\\Guhan Era\\MPLABXProjects\\Assignments\\Projects\\CAR_BLACK_BOX\\main.s\"",
+  "file": "C:/Users/Guhan Era/MPLABXProjects/Assignments/Projects/CAR_BLACK_BOX/main.s",
+  "output": "C:/Users/Guhan Era/MPLABXProjects/Assignments/Projects/CAR_BLACK_BOX/_build/CAR_BLACK_BOX/default/CMakeFiles/CAR_BLACK_BOX_default_default_XC8_assemble.dir/C_/Users/Guhan_Era/MPLABXProjects/Assignments/Projects/CAR_BLACK_BOX/main.s.o"
+},
+{
+  "directory": "C:/Users/Guhan Era/MPLABXProjects/Assignments/Projects/CAR_BLACK_BOX/_build/CAR_BLACK_BOX/default",
+  "command": "c:\\PROGRA~1\\MICROC~1\\xc8\\v3.10\\bin\\xc8-cc.exe -DXPRJ_default=default -D__18F4580__ -D__DEBUG=1 -I\"C:\\Users\\Guhan Era\\MPLABXProjects\\Assignments\\Projects\\CAR_BLACK_BOX\" -c -mcpu=18F4580 \"-mdfp=C:/Users/Guhan Era/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.7.171/xc8\" -fno-short-double -fno-short-float -memi=wordwrite -O0 -maddrqual=ignore -mwarn=-3 -msummary=-psect,-class,+mem,-hex,-file -ginhx32 -Wl,--data-init -mno-keep-startup -mno-download -mno-default-config-bits -std=c99 -gdwarf-3 -mstack=compiled:auto:auto:auto -o CMakeFiles\\CAR_BLACK_BOX_default_default_XC8_assemble.dir\\C_\\Users\\Guhan_Era\\MPLABXProjects\\Assignments\\Projects\\CAR_BLACK_BOX\\startup.s.o -c \"C:\\Users\\Guhan Era\\MPLABXProjects\\Assignments\\Projects\\CAR_BLACK_BOX\\startup.s\"",
+  "file": "C:/Users/Guhan Era/MPLABXProjects/Assignments/Projects/CAR_BLACK_BOX/startup.s",
+  "output": "C:/Users/Guhan Era/MPLABXProjects/Assignments/Projects/CAR_BLACK_BOX/_build/CAR_BLACK_BOX/default/CMakeFiles/CAR_BLACK_BOX_default_default_XC8_assemble.dir/C_/Users/Guhan_Era/MPLABXProjects/Assignments/Projects/CAR_BLACK_BOX/startup.s.o"
+},
+{
+  "directory": "C:/Users/Guhan Era/MPLABXProjects/Assignments/Projects/CAR_BLACK_BOX/_build/CAR_BLACK_BOX/default",
+  "command": "c:\\PROGRA~1\\MICROC~1\\xc8\\v3.10\\bin\\xc8-cc.exe -DXPRJ_default=default -D__18F4580__ -D__DEBUG=1 -c -mcpu=18F4580 \"-mdfp=C:/Users/Guhan Era/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.7.171/xc8\" -fno-short-double -fno-short-float -memi=wordwrite -O0 -maddrqual=ignore -mwarn=-3 -msummary=-psect,-class,+mem,-hex,-file -ginhx32 -Wl,--data-init -mno-keep-startup -mno-download -mno-default-config-bits -std=c99 -gdwarf-3 -mstack=compiled:auto:auto:auto -o CMakeFiles\\CAR_BLACK_BOX_default_default_XC8_compile.dir\\C_\\Users\\Guhan_Era\\MPLABXProjects\\Assignments\\Projects\\CAR_BLACK_BOX\\adc.c.p1 -c \"C:\\Users\\Guhan Era\\MPLABXProjects\\Assignments\\Projects\\CAR_BLACK_BOX\\adc.c\"",
+  "file": "C:/Users/Guhan Era/MPLABXProjects/Assignments/Projects/CAR_BLACK_BOX/adc.c",
+  "output": "C:/Users/Guhan Era/MPLABXProjects/Assignments/Projects/CAR_BLACK_BOX/_build/CAR_BLACK_BOX/default/CMakeFiles/CAR_BLACK_BOX_default_default_XC8_compile.dir/C_/Users/Guhan_Era/MPLABXProjects/Assignments/Projects/CAR_BLACK_BOX/adc.c.p1"
+},
+{
+  "directory": "C:/Users/Guhan Era/MPLABXProjects/Assignments/Projects/CAR_BLACK_BOX/_build/CAR_BLACK_BOX/default",
+  "command": "c:\\PROGRA~1\\MICROC~1\\xc8\\v3.10\\bin\\xc8-cc.exe -DXPRJ_default=default -D__18F4580__ -D__DEBUG=1 -c -mcpu=18F4580 \"-mdfp=C:/Users/Guhan Era/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.7.171/xc8\" -fno-short-double -fno-short-float -memi=wordwrite -O0 -maddrqual=ignore -mwarn=-3 -msummary=-psect,-class,+mem,-hex,-file -ginhx32 -Wl,--data-init -mno-keep-startup -mno-download -mno-default-config-bits -std=c99 -gdwarf-3 -mstack=compiled:auto:auto:auto -o CMakeFiles\\CAR_BLACK_BOX_default_default_XC8_compile.dir\\b0f2a7c99d0a927b384897daa1a37f65\\Assignments\\Projects\\CAR_BLACK_BOX\\dashboard_operations.c.p1 -c \"C:\\Users\\Guhan Era\\MPLABXProjects\\Assignments\\Projects\\CAR_BLACK_BOX\\dashboard_operations.c\"",
+  "file": "C:/Users/Guhan Era/MPLABXProjects/Assignments/Projects/CAR_BLACK_BOX/dashboard_operations.c",
+  "output": "C:/Users/Guhan Era/MPLABXProjects/Assignments/Projects/CAR_BLACK_BOX/_build/CAR_BLACK_BOX/default/CMakeFiles/CAR_BLACK_BOX_default_default_XC8_compile.dir/b0f2a7c99d0a927b384897daa1a37f65/Assignments/Projects/CAR_BLACK_BOX/dashboard_operations.c.p1"
+},
+{
+  "directory": "C:/Users/Guhan Era/MPLABXProjects/Assignments/Projects/CAR_BLACK_BOX/_build/CAR_BLACK_BOX/default",
+  "command": "c:\\PROGRA~1\\MICROC~1\\xc8\\v3.10\\bin\\xc8-cc.exe -DXPRJ_default=default -D__18F4580__ -D__DEBUG=1 -c -mcpu=18F4580 \"-mdfp=C:/Users/Guhan Era/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.7.171/xc8\" -fno-short-double -fno-short-float -memi=wordwrite -O0 -maddrqual=ignore -mwarn=-3 -msummary=-psect,-class,+mem,-hex,-file -ginhx32 -Wl,--data-init -mno-keep-startup -mno-download -mno-default-config-bits -std=c99 -gdwarf-3 -mstack=compiled:auto:auto:auto -o CMakeFiles\\CAR_BLACK_BOX_default_default_XC8_compile.dir\\C_\\Users\\Guhan_Era\\MPLABXProjects\\Assignments\\Projects\\CAR_BLACK_BOX\\ds1307.c.p1 -c \"C:\\Users\\Guhan Era\\MPLABXProjects\\Assignments\\Projects\\CAR_BLACK_BOX\\ds1307.c\"",
+  "file": "C:/Users/Guhan Era/MPLABXProjects/Assignments/Projects/CAR_BLACK_BOX/ds1307.c",
+  "output": "C:/Users/Guhan Era/MPLABXProjects/Assignments/Projects/CAR_BLACK_BOX/_build/CAR_BLACK_BOX/default/CMakeFiles/CAR_BLACK_BOX_default_default_XC8_compile.dir/C_/Users/Guhan_Era/MPLABXProjects/Assignments/Projects/CAR_BLACK_BOX/ds1307.c.p1"
+},
+{
+  "directory": "C:/Users/Guhan Era/MPLABXProjects/Assignments/Projects/CAR_BLACK_BOX/_build/CAR_BLACK_BOX/default",
+  "command": "c:\\PROGRA~1\\MICROC~1\\xc8\\v3.10\\bin\\xc8-cc.exe -DXPRJ_default=default -D__18F4580__ -D__DEBUG=1 -c -mcpu=18F4580 \"-mdfp=C:/Users/Guhan Era/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.7.171/xc8\" -fno-short-double -fno-short-float -memi=wordwrite -O0 -maddrqual=ignore -mwarn=-3 -msummary=-psect,-class,+mem,-hex,-file -ginhx32 -Wl,--data-init -mno-keep-startup -mno-download -mno-default-config-bits -std=c99 -gdwarf-3 -mstack=compiled:auto:auto:auto -o CMakeFiles\\CAR_BLACK_BOX_default_default_XC8_compile.dir\\C_\\Users\\Guhan_Era\\MPLABXProjects\\Assignments\\Projects\\CAR_BLACK_BOX\\i2c.c.p1 -c \"C:\\Users\\Guhan Era\\MPLABXProjects\\Assignments\\Projects\\CAR_BLACK_BOX\\i2c.c\"",
+  "file": "C:/Users/Guhan Era/MPLABXProjects/Assignments/Projects/CAR_BLACK_BOX/i2c.c",
+  "output": "C:/Users/Guhan Era/MPLABXProjects/Assignments/Projects/CAR_BLACK_BOX/_build/CAR_BLACK_BOX/default/CMakeFiles/CAR_BLACK_BOX_default_default_XC8_compile.dir/C_/Users/Guhan_Era/MPLABXProjects/Assignments/Projects/CAR_BLACK_BOX/i2c.c.p1"
+},
+{
+  "directory": "C:/Users/Guhan Era/MPLABXProjects/Assignments/Projects/CAR_BLACK_BOX/_build/CAR_BLACK_BOX/default",
+  "command": "c:\\PROGRA~1\\MICROC~1\\xc8\\v3.10\\bin\\xc8-cc.exe -DXPRJ_default=default -D__18F4580__ -D__DEBUG=1 -c -mcpu=18F4580 \"-mdfp=C:/Users/Guhan Era/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.7.171/xc8\" -fno-short-double -fno-short-float -memi=wordwrite -O0 -maddrqual=ignore -mwarn=-3 -msummary=-psect,-class,+mem,-hex,-file -ginhx32 -Wl,--data-init -mno-keep-startup -mno-download -mno-default-config-bits -std=c99 -gdwarf-3 -mstack=compiled:auto:auto:auto -o CMakeFiles\\CAR_BLACK_BOX_default_default_XC8_compile.dir\\C_\\Users\\Guhan_Era\\MPLABXProjects\\Assignments\\Projects\\CAR_BLACK_BOX\\i2c_eeprom.c.p1 -c \"C:\\Users\\Guhan Era\\MPLABXProjects\\Assignments\\Projects\\CAR_BLACK_BOX\\i2c_eeprom.c\"",
+  "file": "C:/Users/Guhan Era/MPLABXProjects/Assignments/Projects/CAR_BLACK_BOX/i2c_eeprom.c",
+  "output": "C:/Users/Guhan Era/MPLABXProjects/Assignments/Projects/CAR_BLACK_BOX/_build/CAR_BLACK_BOX/default/CMakeFiles/CAR_BLACK_BOX_default_default_XC8_compile.dir/C_/Users/Guhan_Era/MPLABXProjects/Assignments/Projects/CAR_BLACK_BOX/i2c_eeprom.c.p1"
+},
+{
+  "directory": "C:/Users/Guhan Era/MPLABXProjects/Assignments/Projects/CAR_BLACK_BOX/_build/CAR_BLACK_BOX/default",
+  "command": "c:\\PROGRA~1\\MICROC~1\\xc8\\v3.10\\bin\\xc8-cc.exe -DXPRJ_default=default -D__18F4580__ -D__DEBUG=1 -c -mcpu=18F4580 \"-mdfp=C:/Users/Guhan Era/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.7.171/xc8\" -fno-short-double -fno-short-float -memi=wordwrite -O0 -maddrqual=ignore -mwarn=-3 -msummary=-psect,-class,+mem,-hex,-file -ginhx32 -Wl,--data-init -mno-keep-startup -mno-download -mno-default-config-bits -std=c99 -gdwarf-3 -mstack=compiled:auto:auto:auto -o CMakeFiles\\CAR_BLACK_BOX_default_default_XC8_compile.dir\\C_\\Users\\Guhan_Era\\MPLABXProjects\\Assignments\\Projects\\CAR_BLACK_BOX\\lcd.c.p1 -c \"C:\\Users\\Guhan Era\\MPLABXProjects\\Assignments\\Projects\\CAR_BLACK_BOX\\lcd.c\"",
+  "file": "C:/Users/Guhan Era/MPLABXProjects/Assignments/Projects/CAR_BLACK_BOX/lcd.c",
+  "output": "C:/Users/Guhan Era/MPLABXProjects/Assignments/Projects/CAR_BLACK_BOX/_build/CAR_BLACK_BOX/default/CMakeFiles/CAR_BLACK_BOX_default_default_XC8_compile.dir/C_/Users/Guhan_Era/MPLABXProjects/Assignments/Projects/CAR_BLACK_BOX/lcd.c.p1"
+},
+{
+  "directory": "C:/Users/Guhan Era/MPLABXProjects/Assignments/Projects/CAR_BLACK_BOX/_build/CAR_BLACK_BOX/default",
+  "command": "c:\\PROGRA~1\\MICROC~1\\xc8\\v3.10\\bin\\xc8-cc.exe -DXPRJ_default=default -D__18F4580__ -D__DEBUG=1 -c -mcpu=18F4580 \"-mdfp=C:/Users/Guhan Era/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.7.171/xc8\" -fno-short-double -fno-short-float -memi=wordwrite -O0 -maddrqual=ignore -mwarn=-3 -msummary=-psect,-class,+mem,-hex,-file -ginhx32 -Wl,--data-init -mno-keep-startup -mno-download -mno-default-config-bits -std=c99 -gdwarf-3 -mstack=compiled:auto:auto:auto -o CMakeFiles\\CAR_BLACK_BOX_default_default_XC8_compile.dir\\C_\\Users\\Guhan_Era\\MPLABXProjects\\Assignments\\Projects\\CAR_BLACK_BOX\\main.c.p1 -c \"C:\\Users\\Guhan Era\\MPLABXProjects\\Assignments\\Projects\\CAR_BLACK_BOX\\main.c\"",
+  "file": "C:/Users/Guhan Era/MPLABXProjects/Assignments/Projects/CAR_BLACK_BOX/main.c",
+  "output": "C:/Users/Guhan Era/MPLABXProjects/Assignments/Projects/CAR_BLACK_BOX/_build/CAR_BLACK_BOX/default/CMakeFiles/CAR_BLACK_BOX_default_default_XC8_compile.dir/C_/Users/Guhan_Era/MPLABXProjects/Assignments/Projects/CAR_BLACK_BOX/main.c.p1"
+},
+{
+  "directory": "C:/Users/Guhan Era/MPLABXProjects/Assignments/Projects/CAR_BLACK_BOX/_build/CAR_BLACK_BOX/default",
+  "command": "c:\\PROGRA~1\\MICROC~1\\xc8\\v3.10\\bin\\xc8-cc.exe -DXPRJ_default=default -D__18F4580__ -D__DEBUG=1 -c -mcpu=18F4580 \"-mdfp=C:/Users/Guhan Era/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.7.171/xc8\" -fno-short-double -fno-short-float -memi=wordwrite -O0 -maddrqual=ignore -mwarn=-3 -msummary=-psect,-class,+mem,-hex,-file -ginhx32 -Wl,--data-init -mno-keep-startup -mno-download -mno-default-config-bits -std=c99 -gdwarf-3 -mstack=compiled:auto:auto:auto -o CMakeFiles\\CAR_BLACK_BOX_default_default_XC8_compile.dir\\C_\\Users\\Guhan_Era\\MPLABXProjects\\Assignments\\Projects\\CAR_BLACK_BOX\\matrix_keypad.c.p1 -c \"C:\\Users\\Guhan Era\\MPLABXProjects\\Assignments\\Projects\\CAR_BLACK_BOX\\matrix_keypad.c\"",
+  "file": "C:/Users/Guhan Era/MPLABXProjects/Assignments/Projects/CAR_BLACK_BOX/matrix_keypad.c",
+  "output": "C:/Users/Guhan Era/MPLABXProjects/Assignments/Projects/CAR_BLACK_BOX/_build/CAR_BLACK_BOX/default/CMakeFiles/CAR_BLACK_BOX_default_default_XC8_compile.dir/C_/Users/Guhan_Era/MPLABXProjects/Assignments/Projects/CAR_BLACK_BOX/matrix_keypad.c.p1"
+},
+{
+  "directory": "C:/Users/Guhan Era/MPLABXProjects/Assignments/Projects/CAR_BLACK_BOX/_build/CAR_BLACK_BOX/default",
+  "command": "c:\\PROGRA~1\\MICROC~1\\xc8\\v3.10\\bin\\xc8-cc.exe -DXPRJ_default=default -D__18F4580__ -D__DEBUG=1 -c -mcpu=18F4580 \"-mdfp=C:/Users/Guhan Era/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.7.171/xc8\" -fno-short-double -fno-short-float -memi=wordwrite -O0 -maddrqual=ignore -mwarn=-3 -msummary=-psect,-class,+mem,-hex,-file -ginhx32 -Wl,--data-init -mno-keep-startup -mno-download -mno-default-config-bits -std=c99 -gdwarf-3 -mstack=compiled:auto:auto:auto -o CMakeFiles\\CAR_BLACK_BOX_default_default_XC8_compile.dir\\C_\\Users\\Guhan_Era\\MPLABXProjects\\Assignments\\Projects\\CAR_BLACK_BOX\\menu_operations.c.p1 -c \"C:\\Users\\Guhan Era\\MPLABXProjects\\Assignments\\Projects\\CAR_BLACK_BOX\\menu_operations.c\"",
+  "file": "C:/Users/Guhan Era/MPLABXProjects/Assignments/Projects/CAR_BLACK_BOX/menu_operations.c",
+  "output": "C:/Users/Guhan Era/MPLABXProjects/Assignments/Projects/CAR_BLACK_BOX/_build/CAR_BLACK_BOX/default/CMakeFiles/CAR_BLACK_BOX_default_default_XC8_compile.dir/C_/Users/Guhan_Era/MPLABXProjects/Assignments/Projects/CAR_BLACK_BOX/menu_operations.c.p1"
+},
+{
+  "directory": "C:/Users/Guhan Era/MPLABXProjects/Assignments/Projects/CAR_BLACK_BOX/_build/CAR_BLACK_BOX/default",
+  "command": "c:\\PROGRA~1\\MICROC~1\\xc8\\v3.10\\bin\\xc8-cc.exe -DXPRJ_default=default -D__18F4580__ -D__DEBUG=1 -c -mcpu=18F4580 \"-mdfp=C:/Users/Guhan Era/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.7.171/xc8\" -fno-short-double -fno-short-float -memi=wordwrite -O0 -maddrqual=ignore -mwarn=-3 -msummary=-psect,-class,+mem,-hex,-file -ginhx32 -Wl,--data-init -mno-keep-startup -mno-download -mno-default-config-bits -std=c99 -gdwarf-3 -mstack=compiled:auto:auto:auto -o CMakeFiles\\CAR_BLACK_BOX_default_default_XC8_compile.dir\\C_\\Users\\Guhan_Era\\MPLABXProjects\\Assignments\\Projects\\CAR_BLACK_BOX\\password.c.p1 -c \"C:\\Users\\Guhan Era\\MPLABXProjects\\Assignments\\Projects\\CAR_BLACK_BOX\\password.c\"",
+  "file": "C:/Users/Guhan Era/MPLABXProjects/Assignments/Projects/CAR_BLACK_BOX/password.c",
+  "output": "C:/Users/Guhan Era/MPLABXProjects/Assignments/Projects/CAR_BLACK_BOX/_build/CAR_BLACK_BOX/default/CMakeFiles/CAR_BLACK_BOX_default_default_XC8_compile.dir/C_/Users/Guhan_Era/MPLABXProjects/Assignments/Projects/CAR_BLACK_BOX/password.c.p1"
+},
+{
+  "directory": "C:/Users/Guhan Era/MPLABXProjects/Assignments/Projects/CAR_BLACK_BOX/_build/CAR_BLACK_BOX/default",
+  "command": "c:\\PROGRA~1\\MICROC~1\\xc8\\v3.10\\bin\\xc8-cc.exe -DXPRJ_default=default -D__18F4580__ -D__DEBUG=1 -c -mcpu=18F4580 \"-mdfp=C:/Users/Guhan Era/.mchp_packs/Microchip/PIC18Fxxxx_DFP/1.7.171/xc8\" -fno-short-double -fno-short-float -memi=wordwrite -O0 -maddrqual=ignore -mwarn=-3 -msummary=-psect,-class,+mem,-hex,-file -ginhx32 -Wl,--data-init -mno-keep-startup -mno-download -mno-default-config-bits -std=c99 -gdwarf-3 -mstack=compiled:auto:auto:auto -o CMakeFiles\\CAR_BLACK_BOX_default_default_XC8_compile.dir\\C_\\Users\\Guhan_Era\\MPLABXProjects\\Assignments\\Projects\\CAR_BLACK_BOX\\uart.c.p1 -c \"C:\\Users\\Guhan Era\\MPLABXProjects\\Assignments\\Projects\\CAR_BLACK_BOX\\uart.c\"",
+  "file": "C:/Users/Guhan Era/MPLABXProjects/Assignments/Projects/CAR_BLACK_BOX/uart.c",
+  "output": "C:/Users/Guhan Era/MPLABXProjects/Assignments/Projects/CAR_BLACK_BOX/_build/CAR_BLACK_BOX/default/CMakeFiles/CAR_BLACK_BOX_default_default_XC8_compile.dir/C_/Users/Guhan_Era/MPLABXProjects/Assignments/Projects/CAR_BLACK_BOX/uart.c.p1"
+}
+]

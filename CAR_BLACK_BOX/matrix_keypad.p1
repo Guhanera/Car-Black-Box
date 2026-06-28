@@ -1,0 +1,1128 @@
+Version 4.0 HI-TECH Software Intermediate Code
+"31145 C:/Program Files/Microchip/MPLABX/v6.15/packs/Microchip/PIC18F-K_DFP/1.11.281/xc8\pic\include\proc/pic18f45k80.h
+[v _TRISB `Vuc ~T0 @X0 0 e@3987 ]
+"41874
+[v _RBPU `Vb ~T0 @X0 0 e@32655 ]
+"30074
+[v _PORTB `Vuc ~T0 @X0 0 e@3969 ]
+"30080
+[s S1141 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S1141 . RB0 RB1 RB2 RB3 RB4 RB5 RB6 RB7 ]
+"30090
+[s S1142 :3 `uc 1 :1 `uc 1 ]
+[n S1142 . . CCP2_PA2 ]
+"30079
+[u S1140 `S1141 1 `S1142 1 ]
+[n S1140 . . . ]
+"30095
+[v _PORTBbits `VS1140 ~T0 @X0 0 e@3969 ]
+"54 C:/Program Files/Microchip/MPLABX/v6.15/packs/Microchip/PIC18F-K_DFP/1.11.281/xc8\pic\include\proc/pic18f45k80.h
+[; <" RXERRCNT equ 0E41h ;# ">
+"124
+[; <" TXERRCNT equ 0E42h ;# ">
+"194
+[; <" BRGCON1 equ 0E43h ;# ">
+"270
+[; <" BRGCON2 equ 0E44h ;# ">
+"355
+[; <" BRGCON3 equ 0E45h ;# ">
+"408
+[; <" RXFCON0 equ 0E46h ;# ">
+"470
+[; <" RXFCON1 equ 0E47h ;# ">
+"532
+[; <" RXF6SIDH equ 0E48h ;# ">
+"652
+[; <" RXF6SIDL equ 0E49h ;# ">
+"759
+[; <" RXF6EIDH equ 0E4Ah ;# ">
+"879
+[; <" RXF6EIDL equ 0E4Bh ;# ">
+"999
+[; <" RXF7SIDH equ 0E4Ch ;# ">
+"1119
+[; <" RXF7SIDL equ 0E4Dh ;# ">
+"1226
+[; <" RXF7EIDH equ 0E4Eh ;# ">
+"1346
+[; <" RXF7EIDL equ 0E4Fh ;# ">
+"1466
+[; <" RXF8SIDH equ 0E50h ;# ">
+"1586
+[; <" RXF8SIDL equ 0E51h ;# ">
+"1693
+[; <" RXF8EIDH equ 0E52h ;# ">
+"1813
+[; <" RXF8EIDL equ 0E53h ;# ">
+"1933
+[; <" RXF9SIDH equ 0E54h ;# ">
+"2053
+[; <" RXF9SIDL equ 0E55h ;# ">
+"2160
+[; <" RXF9EIDH equ 0E56h ;# ">
+"2280
+[; <" RXF9EIDL equ 0E57h ;# ">
+"2400
+[; <" RXF10SIDH equ 0E58h ;# ">
+"2520
+[; <" RXF10SIDL equ 0E59h ;# ">
+"2627
+[; <" RXF10EIDH equ 0E5Ah ;# ">
+"2747
+[; <" RXF10EIDL equ 0E5Bh ;# ">
+"2867
+[; <" RXF11SIDH equ 0E5Ch ;# ">
+"2987
+[; <" RXF11SIDL equ 0E5Dh ;# ">
+"3094
+[; <" RXF11EIDH equ 0E5Eh ;# ">
+"3214
+[; <" RXF11EIDL equ 0E5Fh ;# ">
+"3334
+[; <" RXF12SIDH equ 0E60h ;# ">
+"3454
+[; <" RXF12SIDL equ 0E61h ;# ">
+"3561
+[; <" RXF12EIDH equ 0E62h ;# ">
+"3681
+[; <" RXF12EIDL equ 0E63h ;# ">
+"3801
+[; <" RXF13SIDH equ 0E64h ;# ">
+"3921
+[; <" RXF13SIDL equ 0E65h ;# ">
+"4028
+[; <" RXF13EIDH equ 0E66h ;# ">
+"4148
+[; <" RXF13EIDL equ 0E67h ;# ">
+"4268
+[; <" RXF14SIDH equ 0E68h ;# ">
+"4388
+[; <" RXF14SIDL equ 0E69h ;# ">
+"4495
+[; <" RXF14EIDH equ 0E6Ah ;# ">
+"4615
+[; <" RXF14EIDL equ 0E6Bh ;# ">
+"4735
+[; <" RXF15SIDH equ 0E6Ch ;# ">
+"4855
+[; <" RXF15SIDL equ 0E6Dh ;# ">
+"4962
+[; <" RXF15EIDH equ 0E6Eh ;# ">
+"5082
+[; <" RXF15EIDL equ 0E6Fh ;# ">
+"5202
+[; <" SDFLC equ 0E70h ;# ">
+"5254
+[; <" RXFBCON0 equ 0E71h ;# ">
+"5338
+[; <" RXFBCON1 equ 0E72h ;# ">
+"5422
+[; <" RXFBCON2 equ 0E73h ;# ">
+"5506
+[; <" RXFBCON3 equ 0E74h ;# ">
+"5590
+[; <" RXFBCON4 equ 0E75h ;# ">
+"5674
+[; <" RXFBCON5 equ 0E76h ;# ">
+"5758
+[; <" RXFBCON6 equ 0E77h ;# ">
+"5842
+[; <" RXFBCON7 equ 0E78h ;# ">
+"5926
+[; <" MSEL0 equ 0E79h ;# ">
+"6014
+[; <" MSEL1 equ 0E7Ah ;# ">
+"6102
+[; <" MSEL2 equ 0E7Bh ;# ">
+"6190
+[; <" MSEL3 equ 0E7Ch ;# ">
+"6278
+[; <" BSEL0 equ 0E7Dh ;# ">
+"6329
+[; <" BIE0 equ 0E7Eh ;# ">
+"6405
+[; <" TXBIE equ 0E7Fh ;# ">
+"6459
+[; <" B0CON equ 0E80h ;# ">
+"6721
+[; <" B0SIDH equ 0E81h ;# ">
+"6841
+[; <" B0SIDL equ 0E82h ;# ">
+"6958
+[; <" B0EIDH equ 0E83h ;# ">
+"7078
+[; <" B0EIDL equ 0E84h ;# ">
+"7198
+[; <" B0DLC equ 0E85h ;# ">
+"7327
+[; <" B0D0 equ 0E86h ;# ">
+"7397
+[; <" B0D1 equ 0E87h ;# ">
+"7467
+[; <" B0D2 equ 0E88h ;# ">
+"7537
+[; <" B0D3 equ 0E89h ;# ">
+"7607
+[; <" B0D4 equ 0E8Ah ;# ">
+"7677
+[; <" B0D5 equ 0E8Bh ;# ">
+"7747
+[; <" B0D6 equ 0E8Ch ;# ">
+"7817
+[; <" B0D7 equ 0E8Dh ;# ">
+"7887
+[; <" CANSTAT_RO9 equ 0E8Eh ;# ">
+"7998
+[; <" CANCON_RO9 equ 0E8Fh ;# ">
+"8090
+[; <" B1CON equ 0E90h ;# ">
+"8352
+[; <" B1SIDH equ 0E91h ;# ">
+"8472
+[; <" B1SIDL equ 0E92h ;# ">
+"8589
+[; <" B1EIDH equ 0E93h ;# ">
+"8709
+[; <" B1EIDL equ 0E94h ;# ">
+"8829
+[; <" B1DLC equ 0E95h ;# ">
+"8958
+[; <" B1D0 equ 0E96h ;# ">
+"9028
+[; <" B1D1 equ 0E97h ;# ">
+"9098
+[; <" B1D2 equ 0E98h ;# ">
+"9168
+[; <" B1D3 equ 0E99h ;# ">
+"9238
+[; <" B1D4 equ 0E9Ah ;# ">
+"9308
+[; <" B1D5 equ 0E9Bh ;# ">
+"9378
+[; <" B1D6 equ 0E9Ch ;# ">
+"9448
+[; <" B1D7 equ 0E9Dh ;# ">
+"9518
+[; <" CANSTAT_RO8 equ 0E9Eh ;# ">
+"9629
+[; <" CANCON_RO8 equ 0E9Fh ;# ">
+"9721
+[; <" B2CON equ 0EA0h ;# ">
+"9983
+[; <" B2SIDH equ 0EA1h ;# ">
+"10103
+[; <" B2SIDL equ 0EA2h ;# ">
+"10229
+[; <" B2EIDH equ 0EA3h ;# ">
+"10349
+[; <" B2EIDL equ 0EA4h ;# ">
+"10469
+[; <" B2DLC equ 0EA5h ;# ">
+"10598
+[; <" B2D0 equ 0EA6h ;# ">
+"10668
+[; <" B2D1 equ 0EA7h ;# ">
+"10738
+[; <" B2D2 equ 0EA8h ;# ">
+"10808
+[; <" B2D3 equ 0EA9h ;# ">
+"10878
+[; <" B2D4 equ 0EAAh ;# ">
+"10948
+[; <" B2D5 equ 0EABh ;# ">
+"11018
+[; <" B2D6 equ 0EACh ;# ">
+"11088
+[; <" B2D7 equ 0EADh ;# ">
+"11158
+[; <" CANSTAT_RO7 equ 0EAEh ;# ">
+"11269
+[; <" CANCON_RO7 equ 0EAFh ;# ">
+"11361
+[; <" B3CON equ 0EB0h ;# ">
+"11623
+[; <" B3SIDH equ 0EB1h ;# ">
+"11743
+[; <" B3SIDL equ 0EB2h ;# ">
+"11869
+[; <" B3EIDH equ 0EB3h ;# ">
+"11989
+[; <" B3EIDL equ 0EB4h ;# ">
+"12109
+[; <" B3DLC equ 0EB5h ;# ">
+"12238
+[; <" B3D0 equ 0EB6h ;# ">
+"12308
+[; <" B3D1 equ 0EB7h ;# ">
+"12378
+[; <" B3D2 equ 0EB8h ;# ">
+"12448
+[; <" B3D3 equ 0EB9h ;# ">
+"12518
+[; <" B3D4 equ 0EBAh ;# ">
+"12588
+[; <" B3D5 equ 0EBBh ;# ">
+"12658
+[; <" B3D6 equ 0EBCh ;# ">
+"12728
+[; <" B3D7 equ 0EBDh ;# ">
+"12798
+[; <" CANSTAT_RO6 equ 0EBEh ;# ">
+"12909
+[; <" CANCON_RO6 equ 0EBFh ;# ">
+"13001
+[; <" B4CON equ 0EC0h ;# ">
+"13263
+[; <" B4SIDH equ 0EC1h ;# ">
+"13383
+[; <" B4SIDL equ 0EC2h ;# ">
+"13509
+[; <" B4EIDH equ 0EC3h ;# ">
+"13629
+[; <" B4EIDL equ 0EC4h ;# ">
+"13749
+[; <" B4DLC equ 0EC5h ;# ">
+"13878
+[; <" B4D0 equ 0EC6h ;# ">
+"13948
+[; <" B4D1 equ 0EC7h ;# ">
+"14018
+[; <" B4D2 equ 0EC8h ;# ">
+"14088
+[; <" B4D3 equ 0EC9h ;# ">
+"14158
+[; <" B4D4 equ 0ECAh ;# ">
+"14228
+[; <" B4D5 equ 0ECBh ;# ">
+"14298
+[; <" B4D6 equ 0ECCh ;# ">
+"14368
+[; <" B4D7 equ 0ECDh ;# ">
+"14438
+[; <" CANSTAT_RO5 equ 0ECEh ;# ">
+"14549
+[; <" CANCON_RO5 equ 0ECFh ;# ">
+"14641
+[; <" B5CON equ 0ED0h ;# ">
+"14903
+[; <" B5SIDH equ 0ED1h ;# ">
+"15023
+[; <" B5SIDL equ 0ED2h ;# ">
+"15149
+[; <" B5EIDH equ 0ED3h ;# ">
+"15269
+[; <" B5EIDL equ 0ED4h ;# ">
+"15389
+[; <" B5DLC equ 0ED5h ;# ">
+"15518
+[; <" B5D0 equ 0ED6h ;# ">
+"15588
+[; <" B5D1 equ 0ED7h ;# ">
+"15658
+[; <" B5D2 equ 0ED8h ;# ">
+"15728
+[; <" B5D3 equ 0ED9h ;# ">
+"15798
+[; <" B5D4 equ 0EDAh ;# ">
+"15868
+[; <" B5D5 equ 0EDBh ;# ">
+"15938
+[; <" B5D6 equ 0EDCh ;# ">
+"16008
+[; <" B5D7 equ 0EDDh ;# ">
+"16078
+[; <" CANSTAT_RO4 equ 0EDEh ;# ">
+"16189
+[; <" CANCON_RO4 equ 0EDFh ;# ">
+"16281
+[; <" RXF0SIDH equ 0EE0h ;# ">
+"16401
+[; <" RXF0SIDL equ 0EE1h ;# ">
+"16508
+[; <" RXF0EIDH equ 0EE2h ;# ">
+"16628
+[; <" RXF0EIDL equ 0EE3h ;# ">
+"16748
+[; <" RXF1SIDH equ 0EE4h ;# ">
+"16868
+[; <" RXF1SIDL equ 0EE5h ;# ">
+"16975
+[; <" RXF1EIDH equ 0EE6h ;# ">
+"17095
+[; <" RXF1EIDL equ 0EE7h ;# ">
+"17215
+[; <" RXF2SIDH equ 0EE8h ;# ">
+"17335
+[; <" RXF2SIDL equ 0EE9h ;# ">
+"17442
+[; <" RXF2EIDH equ 0EEAh ;# ">
+"17562
+[; <" RXF2EIDL equ 0EEBh ;# ">
+"17682
+[; <" RXF3SIDH equ 0EECh ;# ">
+"17802
+[; <" RXF3SIDL equ 0EEDh ;# ">
+"17909
+[; <" RXF3EIDH equ 0EEEh ;# ">
+"18029
+[; <" RXF3EIDL equ 0EEFh ;# ">
+"18149
+[; <" RXF4SIDH equ 0EF0h ;# ">
+"18269
+[; <" RXF4SIDL equ 0EF1h ;# ">
+"18376
+[; <" RXF4EIDH equ 0EF2h ;# ">
+"18496
+[; <" RXF4EIDL equ 0EF3h ;# ">
+"18616
+[; <" RXF5SIDH equ 0EF4h ;# ">
+"18736
+[; <" RXF5SIDL equ 0EF5h ;# ">
+"18843
+[; <" RXF5EIDH equ 0EF6h ;# ">
+"18963
+[; <" RXF5EIDL equ 0EF7h ;# ">
+"19083
+[; <" RXM0SIDH equ 0EF8h ;# ">
+"19203
+[; <" RXM0SIDL equ 0EF9h ;# ">
+"19310
+[; <" RXM0EIDH equ 0EFAh ;# ">
+"19430
+[; <" RXM0EIDL equ 0EFBh ;# ">
+"19550
+[; <" RXM1SIDH equ 0EFCh ;# ">
+"19670
+[; <" RXM1SIDL equ 0EFDh ;# ">
+"19777
+[; <" RXM1EIDH equ 0EFEh ;# ">
+"19897
+[; <" RXM1EIDL equ 0EFFh ;# ">
+"20017
+[; <" TXB2CON equ 0F00h ;# ">
+"20127
+[; <" TXB2SIDH equ 0F01h ;# ">
+"20247
+[; <" TXB2SIDL equ 0F02h ;# ">
+"20359
+[; <" TXB2EIDH equ 0F03h ;# ">
+"20479
+[; <" TXB2EIDL equ 0F04h ;# ">
+"20599
+[; <" TXB2DLC equ 0F05h ;# ">
+"20685
+[; <" TXB2D0 equ 0F06h ;# ">
+"20755
+[; <" TXB2D1 equ 0F07h ;# ">
+"20825
+[; <" TXB2D2 equ 0F08h ;# ">
+"20895
+[; <" TXB2D3 equ 0F09h ;# ">
+"20965
+[; <" TXB2D4 equ 0F0Ah ;# ">
+"21035
+[; <" TXB2D5 equ 0F0Bh ;# ">
+"21105
+[; <" TXB2D6 equ 0F0Ch ;# ">
+"21175
+[; <" TXB2D7 equ 0F0Dh ;# ">
+"21245
+[; <" CANSTAT_RO3 equ 0F0Eh ;# ">
+"21356
+[; <" CANCON_RO3 equ 0F0Fh ;# ">
+"21448
+[; <" TXB1CON equ 0F10h ;# ">
+"21558
+[; <" TXB1SIDH equ 0F11h ;# ">
+"21678
+[; <" TXB1SIDL equ 0F12h ;# ">
+"21790
+[; <" TXB1EIDH equ 0F13h ;# ">
+"21910
+[; <" TXB1EIDL equ 0F14h ;# ">
+"22030
+[; <" TXB1DLC equ 0F15h ;# ">
+"22116
+[; <" TXB1D0 equ 0F16h ;# ">
+"22186
+[; <" TXB1D1 equ 0F17h ;# ">
+"22256
+[; <" TXB1D2 equ 0F18h ;# ">
+"22326
+[; <" TXB1D3 equ 0F19h ;# ">
+"22396
+[; <" TXB1D4 equ 0F1Ah ;# ">
+"22466
+[; <" TXB1D5 equ 0F1Bh ;# ">
+"22536
+[; <" TXB1D6 equ 0F1Ch ;# ">
+"22606
+[; <" TXB1D7 equ 0F1Dh ;# ">
+"22676
+[; <" CANSTAT_RO2 equ 0F1Eh ;# ">
+"22787
+[; <" CANCON_RO2 equ 0F1Fh ;# ">
+"22879
+[; <" TXB0CON equ 0F20h ;# ">
+"22989
+[; <" TXB0SIDH equ 0F21h ;# ">
+"23109
+[; <" TXB0SIDL equ 0F22h ;# ">
+"23221
+[; <" TXB0EIDH equ 0F23h ;# ">
+"23341
+[; <" TXB0EIDL equ 0F24h ;# ">
+"23461
+[; <" TXB0DLC equ 0F25h ;# ">
+"23547
+[; <" TXB0D0 equ 0F26h ;# ">
+"23617
+[; <" TXB0D1 equ 0F27h ;# ">
+"23687
+[; <" TXB0D2 equ 0F28h ;# ">
+"23757
+[; <" TXB0D3 equ 0F29h ;# ">
+"23827
+[; <" TXB0D4 equ 0F2Ah ;# ">
+"23897
+[; <" TXB0D5 equ 0F2Bh ;# ">
+"23967
+[; <" TXB0D6 equ 0F2Ch ;# ">
+"24037
+[; <" TXB0D7 equ 0F2Dh ;# ">
+"24107
+[; <" CANSTAT_RO1 equ 0F2Eh ;# ">
+"24218
+[; <" CANCON_RO1 equ 0F2Fh ;# ">
+"24310
+[; <" RXB1CON equ 0F30h ;# ">
+"24470
+[; <" RXB1SIDH equ 0F31h ;# ">
+"24590
+[; <" RXB1SIDL equ 0F32h ;# ">
+"24707
+[; <" RXB1EIDH equ 0F33h ;# ">
+"24827
+[; <" RXB1EIDL equ 0F34h ;# ">
+"24947
+[; <" RXB1DLC equ 0F35h ;# ">
+"25061
+[; <" RXB1D0 equ 0F36h ;# ">
+"25131
+[; <" RXB1D1 equ 0F37h ;# ">
+"25201
+[; <" RXB1D2 equ 0F38h ;# ">
+"25271
+[; <" RXB1D3 equ 0F39h ;# ">
+"25341
+[; <" RXB1D4 equ 0F3Ah ;# ">
+"25411
+[; <" RXB1D5 equ 0F3Bh ;# ">
+"25481
+[; <" RXB1D6 equ 0F3Ch ;# ">
+"25551
+[; <" RXB1D7 equ 0F3Dh ;# ">
+"25621
+[; <" CANSTAT_RO0 equ 0F3Eh ;# ">
+"25732
+[; <" CANCON_RO0 equ 0F3Fh ;# ">
+"25824
+[; <" PSPCON equ 0F46h ;# ">
+"25863
+[; <" CCP5CON equ 0F47h ;# ">
+"25942
+[; <" CCPR5 equ 0F48h ;# ">
+"25949
+[; <" CCPR5L equ 0F48h ;# ">
+"25969
+[; <" CCPR5H equ 0F49h ;# ">
+"25989
+[; <" CCP4CON equ 0F4Ah ;# ">
+"26068
+[; <" CCPR4 equ 0F4Bh ;# ">
+"26075
+[; <" CCPR4L equ 0F4Bh ;# ">
+"26095
+[; <" CCPR4H equ 0F4Ch ;# ">
+"26115
+[; <" CCP3CON equ 0F4Dh ;# ">
+"26194
+[; <" CCPR3 equ 0F4Eh ;# ">
+"26201
+[; <" CCPR3L equ 0F4Eh ;# ">
+"26221
+[; <" CCPR3H equ 0F4Fh ;# ">
+"26241
+[; <" CCP2CON equ 0F50h ;# ">
+"26246
+[; <" ECCP2CON equ 0F50h ;# ">
+"26397
+[; <" CCPR2 equ 0F51h ;# ">
+"26404
+[; <" CCPR2L equ 0F51h ;# ">
+"26424
+[; <" CCPR2H equ 0F52h ;# ">
+"26444
+[; <" CTMUICON equ 0F53h ;# ">
+"26520
+[; <" CTMUCONL equ 0F54h ;# ">
+"26598
+[; <" CTMUCONH equ 0F55h ;# ">
+"26655
+[; <" PADCFG1 equ 0F56h ;# ">
+"26696
+[; <" PMD2 equ 0F57h ;# ">
+"26728
+[; <" PMD1 equ 0F58h ;# ">
+"26798
+[; <" PMD0 equ 0F59h ;# ">
+"26875
+[; <" IOCB equ 0F5Ah ;# ">
+"26914
+[; <" WPUB equ 0F5Bh ;# ">
+"26976
+[; <" ANCON1 equ 0F5Ch ;# ">
+"27076
+[; <" ANCON0 equ 0F5Dh ;# ">
+"27188
+[; <" CM2CON equ 0F5Eh ;# ">
+"27193
+[; <" CM2CON1 equ 0F5Eh ;# ">
+"27440
+[; <" CM1CON equ 0F5Fh ;# ">
+"27445
+[; <" CM1CON1 equ 0F5Fh ;# ">
+"27720
+[; <" RXB0CON equ 0F60h ;# ">
+"27904
+[; <" RXB0SIDH equ 0F61h ;# ">
+"28024
+[; <" RXB0SIDL equ 0F62h ;# ">
+"28141
+[; <" RXB0EIDH equ 0F63h ;# ">
+"28261
+[; <" RXB0EIDL equ 0F64h ;# ">
+"28381
+[; <" RXB0DLC equ 0F65h ;# ">
+"28495
+[; <" RXB0D0 equ 0F66h ;# ">
+"28565
+[; <" RXB0D1 equ 0F67h ;# ">
+"28635
+[; <" RXB0D2 equ 0F68h ;# ">
+"28705
+[; <" RXB0D3 equ 0F69h ;# ">
+"28775
+[; <" RXB0D4 equ 0F6Ah ;# ">
+"28845
+[; <" RXB0D5 equ 0F6Bh ;# ">
+"28915
+[; <" RXB0D6 equ 0F6Ch ;# ">
+"28985
+[; <" RXB0D7 equ 0F6Dh ;# ">
+"29055
+[; <" CANSTAT equ 0F6Eh ;# ">
+"29166
+[; <" CANCON equ 0F6Fh ;# ">
+"29258
+[; <" CIOCON equ 0F70h ;# ">
+"29303
+[; <" COMSTAT equ 0F71h ;# ">
+"29398
+[; <" ECANCON equ 0F72h ;# ">
+"29475
+[; <" EEDATA equ 0F73h ;# ">
+"29495
+[; <" EEADR equ 0F74h ;# ">
+"29515
+[; <" EEADRH equ 0F75h ;# ">
+"29535
+[; <" PIE5 equ 0F76h ;# ">
+"29618
+[; <" PIR5 equ 0F77h ;# ">
+"29701
+[; <" IPR5 equ 0F78h ;# ">
+"29811
+[; <" TXREG2 equ 0F79h ;# ">
+"29831
+[; <" RCREG2 equ 0F7Ah ;# ">
+"29851
+[; <" SPBRG2 equ 0F7Bh ;# ">
+"29871
+[; <" SPBRGH2 equ 0F7Ch ;# ">
+"29891
+[; <" SPBRGH1 equ 0F7Dh ;# ">
+"29911
+[; <" EECON2 equ 0F7Eh ;# ">
+"29931
+[; <" EECON1 equ 0F7Fh ;# ">
+"29997
+[; <" PORTA equ 0F80h ;# ">
+"30076
+[; <" PORTB equ 0F81h ;# ">
+"30147
+[; <" PORTC equ 0F82h ;# ">
+"30233
+[; <" PORTD equ 0F83h ;# ">
+"30304
+[; <" PORTE equ 0F84h ;# ">
+"30403
+[; <" TMR4 equ 0F87h ;# ">
+"30423
+[; <" T4CON equ 0F88h ;# ">
+"30494
+[; <" LATA equ 0F89h ;# ">
+"30596
+[; <" LATB equ 0F8Ah ;# ">
+"30708
+[; <" LATC equ 0F8Bh ;# ">
+"30820
+[; <" LATD equ 0F8Ch ;# ">
+"30932
+[; <" LATE equ 0F8Dh ;# ">
+"30984
+[; <" SLRCON equ 0F90h ;# ">
+"31028
+[; <" ODCON equ 0F91h ;# ">
+"31090
+[; <" TRISA equ 0F92h ;# ">
+"31147
+[; <" TRISB equ 0F93h ;# ">
+"31209
+[; <" TRISC equ 0F94h ;# ">
+"31271
+[; <" TRISD equ 0F95h ;# ">
+"31333
+[; <" TRISE equ 0F96h ;# ">
+"31365
+[; <" CCPTMRS equ 0F99h ;# ">
+"31409
+[; <" REFOCON equ 0F9Ah ;# ">
+"31474
+[; <" OSCTUNE equ 0F9Bh ;# ">
+"31544
+[; <" PSTR1CON equ 0F9Ch ;# ">
+"31610
+[; <" PIE1 equ 0F9Dh ;# ">
+"31687
+[; <" PIR1 equ 0F9Eh ;# ">
+"31764
+[; <" IPR1 equ 0F9Fh ;# ">
+"31841
+[; <" PIE2 equ 0FA0h ;# ">
+"31895
+[; <" PIR2 equ 0FA1h ;# ">
+"31949
+[; <" IPR2 equ 0FA2h ;# ">
+"32003
+[; <" PIE3 equ 0FA3h ;# ">
+"32091
+[; <" PIR3 equ 0FA4h ;# ">
+"32152
+[; <" IPR3 equ 0FA5h ;# ">
+"32213
+[; <" RCSTA2 equ 0FA6h ;# ">
+"32349
+[; <" BAUDCON1 equ 0FA7h ;# ">
+"32505
+[; <" HLVDCON equ 0FA8h ;# ">
+"32575
+[; <" PR4 equ 0FA9h ;# ">
+"32595
+[; <" T1GCON equ 0FAAh ;# ">
+"32699
+[; <" RCSTA1 equ 0FABh ;# ">
+"32704
+[; <" RCSTA equ 0FABh ;# ">
+"33037
+[; <" TXSTA1 equ 0FACh ;# ">
+"33042
+[; <" TXSTA equ 0FACh ;# ">
+"33325
+[; <" TXREG1 equ 0FADh ;# ">
+"33330
+[; <" TXREG equ 0FADh ;# ">
+"33363
+[; <" RCREG1 equ 0FAEh ;# ">
+"33368
+[; <" RCREG equ 0FAEh ;# ">
+"33401
+[; <" SPBRG1 equ 0FAFh ;# ">
+"33406
+[; <" SPBRG equ 0FAFh ;# ">
+"33439
+[; <" T3GCON equ 0FB0h ;# ">
+"33543
+[; <" T3CON equ 0FB1h ;# ">
+"33654
+[; <" TMR3 equ 0FB2h ;# ">
+"33661
+[; <" TMR3L equ 0FB2h ;# ">
+"33681
+[; <" TMR3H equ 0FB3h ;# ">
+"33701
+[; <" CMSTAT equ 0FB4h ;# ">
+"33706
+[; <" CMSTATUS equ 0FB4h ;# ">
+"33783
+[; <" CVRCON equ 0FB5h ;# ">
+"33868
+[; <" PIE4 equ 0FB6h ;# ">
+"33925
+[; <" PIR4 equ 0FB7h ;# ">
+"33982
+[; <" IPR4 equ 0FB8h ;# ">
+"34047
+[; <" BAUDCON2 equ 0FB9h ;# ">
+"34179
+[; <" TXSTA2 equ 0FBAh ;# ">
+"34306
+[; <" CCP1CON equ 0FBBh ;# ">
+"34311
+[; <" ECCP1CON equ 0FBBh ;# ">
+"34498
+[; <" CCPR1 equ 0FBCh ;# ">
+"34505
+[; <" CCPR1L equ 0FBCh ;# ">
+"34525
+[; <" CCPR1H equ 0FBDh ;# ">
+"34545
+[; <" ECCP1DEL equ 0FBEh ;# ">
+"34550
+[; <" PWM1CON equ 0FBEh ;# ">
+"34683
+[; <" ECCP1AS equ 0FBFh ;# ">
+"34765
+[; <" ADCON2 equ 0FC0h ;# ">
+"34836
+[; <" ADCON1 equ 0FC1h ;# ">
+"34940
+[; <" ADCON0 equ 0FC2h ;# ">
+"35065
+[; <" ADRES equ 0FC3h ;# ">
+"35072
+[; <" ADRESL equ 0FC3h ;# ">
+"35092
+[; <" ADRESH equ 0FC4h ;# ">
+"35112
+[; <" SSPCON2 equ 0FC5h ;# ">
+"35207
+[; <" SSPCON1 equ 0FC6h ;# ">
+"35277
+[; <" SSPSTAT equ 0FC7h ;# ">
+"35509
+[; <" SSPADD equ 0FC8h ;# ">
+"35579
+[; <" SSPBUF equ 0FC9h ;# ">
+"35599
+[; <" T2CON equ 0FCAh ;# ">
+"35670
+[; <" PR2 equ 0FCBh ;# ">
+"35675
+[; <" MEMCON equ 0FCBh ;# ">
+"35796
+[; <" TMR2 equ 0FCCh ;# ">
+"35816
+[; <" T1CON equ 0FCDh ;# ">
+"35918
+[; <" TMR1 equ 0FCEh ;# ">
+"35925
+[; <" TMR1L equ 0FCEh ;# ">
+"35945
+[; <" TMR1H equ 0FCFh ;# ">
+"35965
+[; <" RCON equ 0FD0h ;# ">
+"36118
+[; <" WDTCON equ 0FD1h ;# ">
+"36178
+[; <" OSCCON2 equ 0FD2h ;# ">
+"36250
+[; <" OSCCON equ 0FD3h ;# ">
+"36327
+[; <" T0CON equ 0FD5h ;# ">
+"36397
+[; <" TMR0 equ 0FD6h ;# ">
+"36404
+[; <" TMR0L equ 0FD6h ;# ">
+"36424
+[; <" TMR0H equ 0FD7h ;# ">
+"36444
+[; <" STATUS equ 0FD8h ;# ">
+"36515
+[; <" FSR2 equ 0FD9h ;# ">
+"36522
+[; <" FSR2L equ 0FD9h ;# ">
+"36542
+[; <" FSR2H equ 0FDAh ;# ">
+"36562
+[; <" PLUSW2 equ 0FDBh ;# ">
+"36582
+[; <" PREINC2 equ 0FDCh ;# ">
+"36602
+[; <" POSTDEC2 equ 0FDDh ;# ">
+"36622
+[; <" POSTINC2 equ 0FDEh ;# ">
+"36642
+[; <" INDF2 equ 0FDFh ;# ">
+"36662
+[; <" BSR equ 0FE0h ;# ">
+"36682
+[; <" FSR1 equ 0FE1h ;# ">
+"36689
+[; <" FSR1L equ 0FE1h ;# ">
+"36709
+[; <" FSR1H equ 0FE2h ;# ">
+"36729
+[; <" PLUSW1 equ 0FE3h ;# ">
+"36749
+[; <" PREINC1 equ 0FE4h ;# ">
+"36769
+[; <" POSTDEC1 equ 0FE5h ;# ">
+"36789
+[; <" POSTINC1 equ 0FE6h ;# ">
+"36809
+[; <" INDF1 equ 0FE7h ;# ">
+"36829
+[; <" WREG equ 0FE8h ;# ">
+"36849
+[; <" FSR0 equ 0FE9h ;# ">
+"36856
+[; <" FSR0L equ 0FE9h ;# ">
+"36876
+[; <" FSR0H equ 0FEAh ;# ">
+"36896
+[; <" PLUSW0 equ 0FEBh ;# ">
+"36916
+[; <" PREINC0 equ 0FECh ;# ">
+"36936
+[; <" POSTDEC0 equ 0FEDh ;# ">
+"36956
+[; <" POSTINC0 equ 0FEEh ;# ">
+"36976
+[; <" INDF0 equ 0FEFh ;# ">
+"36996
+[; <" INTCON3 equ 0FF0h ;# ">
+"37108
+[; <" INTCON2 equ 0FF1h ;# ">
+"37201
+[; <" INTCON equ 0FF2h ;# ">
+"37206
+[; <" INTCON1 equ 0FF2h ;# ">
+"37433
+[; <" PROD equ 0FF3h ;# ">
+"37440
+[; <" PRODL equ 0FF3h ;# ">
+"37460
+[; <" PRODH equ 0FF4h ;# ">
+"37480
+[; <" TABLAT equ 0FF5h ;# ">
+"37502
+[; <" TBLPTR equ 0FF6h ;# ">
+"37509
+[; <" TBLPTRL equ 0FF6h ;# ">
+"37529
+[; <" TBLPTRH equ 0FF7h ;# ">
+"37549
+[; <" TBLPTRU equ 0FF8h ;# ">
+"37571
+[; <" PCLAT equ 0FF9h ;# ">
+"37578
+[; <" PC equ 0FF9h ;# ">
+"37585
+[; <" PCL equ 0FF9h ;# ">
+"37605
+[; <" PCLATH equ 0FFAh ;# ">
+"37625
+[; <" PCLATU equ 0FFBh ;# ">
+"37645
+[; <" STKPTR equ 0FFCh ;# ">
+"37719
+[; <" TOS equ 0FFDh ;# ">
+"37726
+[; <" TOSL equ 0FFDh ;# ">
+"37746
+[; <" TOSH equ 0FFEh ;# ">
+"37766
+[; <" TOSU equ 0FFFh ;# ">
+"3 matrix_keypad.c
+[v _init_mat_kp `(v ~T0 @X0 1 ef ]
+"4
+{
+[e :U _init_mat_kp ]
+[f ]
+"5
+[e = _TRISB -> & | -> _TRISB `i -> 30 `i -> 31 `i `uc ]
+"6
+[e = _RBPU -> -> 0 `i `b ]
+"7
+[e =| _PORTB -> -> 224 `i `Vuc ]
+"8
+[e :UE 1542 ]
+}
+"10
+[v _scan_keys `(uc ~T0 @X0 1 ef ]
+"11
+{
+[e :U _scan_keys ]
+[f ]
+"12
+[e = . . _PORTBbits 0 5 -> -> 0 `i `uc ]
+[e = . . _PORTBbits 0 6 -> -> 1 `i `uc ]
+[e = . . _PORTBbits 0 7 -> -> 1 `i `uc ]
+"13
+[e $ ! == -> . . _PORTBbits 0 1 `i -> 0 `i 1544  ]
+"14
+[e ) -> -> 1 `i `uc ]
+[e $UE 1543  ]
+[e :U 1544 ]
+"15
+[e $ ! == -> . . _PORTBbits 0 2 `i -> 0 `i 1545  ]
+"16
+[e ) -> -> 4 `i `uc ]
+[e $UE 1543  ]
+[e :U 1545 ]
+"17
+[e $ ! == -> . . _PORTBbits 0 3 `i -> 0 `i 1546  ]
+"18
+[e ) -> -> 7 `i `uc ]
+[e $UE 1543  ]
+[e :U 1546 ]
+"19
+[e $ ! == -> . . _PORTBbits 0 4 `i -> 0 `i 1547  ]
+"20
+[e ) -> -> 10 `i `uc ]
+[e $UE 1543  ]
+[e :U 1547 ]
+"22
+[e = . . _PORTBbits 0 6 -> -> 0 `i `uc ]
+[e = . . _PORTBbits 0 5 -> -> 1 `i `uc ]
+[e = . . _PORTBbits 0 7 -> -> 1 `i `uc ]
+"23
+[e $ ! == -> . . _PORTBbits 0 1 `i -> 0 `i 1548  ]
+"24
+[e ) -> -> 2 `i `uc ]
+[e $UE 1543  ]
+[e :U 1548 ]
+"25
+[e $ ! == -> . . _PORTBbits 0 2 `i -> 0 `i 1549  ]
+"26
+[e ) -> -> 5 `i `uc ]
+[e $UE 1543  ]
+[e :U 1549 ]
+"27
+[e $ ! == -> . . _PORTBbits 0 3 `i -> 0 `i 1550  ]
+"28
+[e ) -> -> 8 `i `uc ]
+[e $UE 1543  ]
+[e :U 1550 ]
+"29
+[e $ ! == -> . . _PORTBbits 0 4 `i -> 0 `i 1551  ]
+"30
+[e ) -> -> 11 `i `uc ]
+[e $UE 1543  ]
+[e :U 1551 ]
+"32
+[e = . . _PORTBbits 0 7 -> -> 0 `i `uc ]
+[e = . . _PORTBbits 0 5 -> -> 1 `i `uc ]
+[e = . . _PORTBbits 0 6 -> -> 1 `i `uc ]
+"33
+[e $ ! == -> . . _PORTBbits 0 1 `i -> 0 `i 1552  ]
+"34
+[e ) -> -> 3 `i `uc ]
+[e $UE 1543  ]
+[e :U 1552 ]
+"35
+[e $ ! == -> . . _PORTBbits 0 2 `i -> 0 `i 1553  ]
+"36
+[e ) -> -> 6 `i `uc ]
+[e $UE 1543  ]
+[e :U 1553 ]
+"37
+[e $ ! == -> . . _PORTBbits 0 3 `i -> 0 `i 1554  ]
+"38
+[e ) -> -> 9 `i `uc ]
+[e $UE 1543  ]
+[e :U 1554 ]
+"39
+[e $ ! == -> . . _PORTBbits 0 4 `i -> 0 `i 1555  ]
+"40
+[e ) -> -> 12 `i `uc ]
+[e $UE 1543  ]
+[e :U 1555 ]
+"42
+[e ) -> -> 0 `i `uc ]
+[e $UE 1543  ]
+"44
+[e :UE 1543 ]
+}
+"46
+[v _read_mat_kp `(uc ~T0 @X0 1 ef1`uc ]
+"47
+{
+[e :U _read_mat_kp ]
+"46
+[v _trig `uc ~T0 @X0 1 r1 ]
+"47
+[f ]
+"48
+[v F12416 `uc ~T0 @X0 1 s key ]
+"49
+[v F12417 `uc ~T0 @X0 1 s flag ]
+[i F12417
+-> -> 0 `i `uc
+]
+"50
+[v F12418 `ui ~T0 @X0 1 s delay ]
+[i F12418
+-> -> 0 `i `ui
+]
+"52
+[e $ ! == -> _trig `i -> 0 `i 1557  ]
+"53
+{
+"54
+[e ) ( _scan_keys ..  ]
+[e $UE 1556  ]
+"55
+}
+[e $U 1558  ]
+"56
+[e :U 1557 ]
+[e $ ! == -> _trig `i -> 1 `i 1559  ]
+"57
+{
+"58
+[e = F12416 ( _scan_keys ..  ]
+"59
+[e $ ! && != -> F12416 `i -> 0 `i == -> F12417 `i -> 0 `i 1560  ]
+"60
+{
+"61
+[e = F12417 -> -> 1 `i `uc ]
+"62
+[e ) F12416 ]
+[e $UE 1556  ]
+"63
+}
+[e $U 1561  ]
+"64
+[e :U 1560 ]
+[e $ ! == -> F12416 `i -> 0 `i 1562  ]
+"65
+{
+"66
+[e = F12417 -> -> 0 `i `uc ]
+"67
+}
+[e :U 1562 ]
+[e :U 1561 ]
+"68
+}
+[e :U 1559 ]
+[e :U 1558 ]
+"69
+[e ) -> -> 0 `i `uc ]
+[e $UE 1556  ]
+"70
+[e :UE 1556 ]
+}

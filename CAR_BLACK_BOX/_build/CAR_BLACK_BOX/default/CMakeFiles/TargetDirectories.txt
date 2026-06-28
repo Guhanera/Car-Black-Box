@@ -1,0 +1,5 @@
+C:/Users/Guhan Era/MPLABXProjects/Assignments/Projects/CAR_BLACK_BOX/_build/CAR_BLACK_BOX/default/CMakeFiles/CAR_BLACK_BOX_default_default_XC8_assemble.dir
+C:/Users/Guhan Era/MPLABXProjects/Assignments/Projects/CAR_BLACK_BOX/_build/CAR_BLACK_BOX/default/CMakeFiles/CAR_BLACK_BOX_default_default_XC8_compile.dir
+C:/Users/Guhan Era/MPLABXProjects/Assignments/Projects/CAR_BLACK_BOX/_build/CAR_BLACK_BOX/default/CMakeFiles/CAR_BLACK_BOX_default_image_R0X2NCFE.dir
+C:/Users/Guhan Era/MPLABXProjects/Assignments/Projects/CAR_BLACK_BOX/_build/CAR_BLACK_BOX/default/CMakeFiles/edit_cache.dir
+C:/Users/Guhan Era/MPLABXProjects/Assignments/Projects/CAR_BLACK_BOX/_build/CAR_BLACK_BOX/default/CMakeFiles/rebuild_cache.dir
